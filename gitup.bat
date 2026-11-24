@@ -15,7 +15,7 @@ echo !ESC![92m===== 1/3 與遠端同步===== 結束!ESC![0m
 echo.
 echo !ESC![101;93m===== 2/3 變更記錄===== 開始!ESC![0m
 git add --all
-set /p mes=請輸入相關訊息:  
+::set /p mes=請輸入相關訊息:  
 
 if [%mes%] equ [] (set mes="update")
 echo %mes%
